@@ -62,3 +62,12 @@ The Libmedia engine is pinned to Vega's exact source commit
 `727ed02d2a85fc3e0a0b78ea1c1c6f86777dc430`, not a floating branch.
 It is powered by upstream libmedia (LGPL-3.0-or-later); see the engine's
 third-party notices before distributing builds.
+
+
+## Windows test build
+
+Pushes to `feature/tauri-iptv-desktop` run the Windows CI workflow. A successful
+run publishes a prerelease containing the NSIS `.exe` installer and MSI package.
+Download the latest test build from the repository Releases page.
+
+The Tauri Windows icon is stored at `src-tauri/icons/icon.ico`.
