@@ -65,7 +65,7 @@ export class VegaPlayer {
   async play(): Promise<void> { this.assertAlive(); await this.engine.play(); }
   async pause(): Promise<void> { this.assertAlive(); await this.engine.pause(); }
   async seek(seconds: number): Promise<void> { this.assertAlive(); await this.engine.seek(Math.max(0, seconds)); }
-  setVolume(volume: number): void { this.assertAlive(); this.engine.setVolume(Math.max(0, Math.min(1, volume))); }
+  setVolume(volume: number): void { this.assertAlive(); this.engine.setVolume(Math.max(0, Math.min(2, volume))); }
   setMuted(muted: boolean): void { this.assertAlive(); this.engine.setMuted(muted); }
   setPlaybackRate(rate: number): void { this.assertAlive(); this.engine.setPlaybackRate(rate); }
   async selectQuality(id: number): Promise<void> { this.assertAlive(); await this.engine.selectQuality(id); }
