@@ -3,13 +3,23 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "tauri:build": "tauri build"
+  },
   "dependencies": {
-    "@vega/libmedia-engine": "https://codeload.github.com/vega-org/web-player-engine/tar.gz/727ed02d2a85fc3e0a0b78ea1c1c6f86777dc430"
+    "@tauri-apps/api": "^2.8.0",
+    "@vega/libmedia-engine": "https://codeload.github.com/vega-org/web-player-engine/tar.gz/727ed02d2a85fc3e0a0b78ea1c1c6f86777dc430",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
   },
   "devDependencies": {
-    "typescript": "~6.0.3"
-  },
-  "scripts": {
-    "typecheck": "tsc --noEmit"
+    "@tauri-apps/cli": "^2.8.4",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "~6.0.3",
+    "vite": "^7.1.7"
   }
 }
